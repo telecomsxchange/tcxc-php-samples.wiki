@@ -1,4 +1,4 @@
-Welcome to the tcxc-php wiki!
+Welcome to the TelecomsXChange API wiki!
 
 Our mission to provide web and mobile developers with a simple to use yet powerful APIs to initiate voice calls to any phone number in the world including ringing Phones on OTT apps at a fraction of the cost of what twilio, nexmo, Plivo with a lot more control and redundancy. 
 
